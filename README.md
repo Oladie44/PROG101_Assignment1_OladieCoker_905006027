@@ -15,7 +15,7 @@ Open Flowgorithm and load algorithms/flowgorithm_chart.fprg (or copy the text fr
 Click the Play ($\triangleright$) button on the top toolbar to execute the flowchart.
 Enter test values:Sample Input 1: Name = Sorie Kamara, pH = 5.8, Rainfall = 15.0, Nitrogen = 60.0Expected Result: Recommended Crop = Rice, Irrigation Need = 20.0 Liters/m² over 7 days.
 Author & Academic Information
-Student Name: [Your Full Name]
-Student ID: [Your Student ID]
-Lecturer / Examiner: Elijah Fullah
+Student Name: Oladie Cynthia Coker
+Student ID: 905006027
+Lecturer / Examiner: Julius Laggah
 Course Code: PROG101
